@@ -28,7 +28,7 @@ set -u
 case `uname` in
     Linux)
         echo "Installing Ubuntu dependencies..."
-        sudo apt-get install -y \
+        sudo apt-get install --fix-missing -y \
             build-essential \
             libasound2-dev \
             libgl1-mesa-dev \
